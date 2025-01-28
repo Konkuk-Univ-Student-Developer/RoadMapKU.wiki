@@ -7,11 +7,12 @@
 
 
 ## 기능
-- 직군을 통한 수업 검색 기능
-- 직군 검색 기능
-- 검색 기록을 통한 검색 기능
-- 내 로드맵 URL 공유 기능
-- 내 로드맵 스크린샷 저장 기능
+- [직군을 통한 수업 검색 기능](https://github.com/Konkuk-Univ-Student-Developer/RoadMapKU/wiki/%EA%B8%B0%EB%8A%A5#%EC%A7%81%EA%B5%B0%EC%9D%84-%ED%86%B5%ED%95%9C-%EC%88%98%EC%97%85-%EA%B2%80%EC%83%89-%EA%B8%B0%EB%8A%A5)
+- [직군 검색 기능](https://github.com/Konkuk-Univ-Student-Developer/RoadMapKU/wiki/%EA%B8%B0%EB%8A%A5#%EC%A7%81%EA%B5%B0-%EA%B2%80%EC%83%89-%EA%B8%B0%EB%8A%A5)
+- [검색 기록을 통한 검색 기능](https://github.com/Konkuk-Univ-Student-Developer/RoadMapKU/wiki/%EA%B8%B0%EB%8A%A5#%EA%B2%80%EC%83%89-%EA%B8%B0%EB%A1%9D%EC%9D%84-%ED%86%B5%ED%95%9C-%EA%B2%80%EC%83%89-%EA%B8%B0%EB%8A%A5)
+- [내 로드맵 추가 및 삭제 기능](https://github.com/Konkuk-Univ-Student-Developer/RoadMapKU/wiki/%EA%B8%B0%EB%8A%A5#%EB%82%B4-%EB%A1%9C%EB%93%9C%EB%A7%B5-%EC%B6%94%EA%B0%80-%EB%B0%8F-%EC%82%AD%EC%A0%9C-%EA%B8%B0%EB%8A%A5)
+- [내 로드맵 URL 공유 기능](https://github.com/Konkuk-Univ-Student-Developer/RoadMapKU/wiki/%EA%B8%B0%EB%8A%A5#%EB%82%B4-%EB%A1%9C%EB%93%9C%EB%A7%B5-url-%EA%B3%B5%EC%9C%A0-%EA%B8%B0%EB%8A%A5)
+- [내 로드맵 스크린샷 저장 기능](https://github.com/Konkuk-Univ-Student-Developer/RoadMapKU/wiki/%EA%B8%B0%EB%8A%A5#%EB%82%B4-%EB%A1%9C%EB%93%9C%EB%A7%B5-%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7-%EC%A0%80%EC%9E%A5-%EA%B8%B0%EB%8A%A5)
 
 ## 개발 문서
 - 프론트엔드
